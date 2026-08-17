@@ -1,0 +1,2 @@
+# AI-Based-Grid-Tied-Solar-Energy-Theft-and-Phantom-Load-Detection
+AI-based grid-tied solar monitoring system uses real-time voltage, current, power factor, and energy data with Random Forest and SVM to detect theft, meter tampering, bypassing, and phantom loads. A Python or MATLAB/Simulink dashboard provides alerts and anomaly reports, improving energy accountability, grid reliability, and renewable integration.
